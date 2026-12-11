@@ -4,4 +4,4 @@ El design system y kit de arranque de los portales (documentación `/ds`, demo y
 
 Este repo es **público**: nada real dentro (ni datos de personas o marcas, ni claves).
 
-Antes de tocar algo, infórmate en la bóveda (`00_Brain/`): `wiki/concepts/Design System Astratic UI - Manual técnico.md`, `wiki/projects/Design System Astratic UI.md` y las reglas de Diseño y Código.
+Antes de tocar algo, infórmate en la bóveda (`00_Brain/`): `Portal/Otros/Design system antiguo (Astratic UI).md`, y usa las skills `codigo` y `diseno`.
